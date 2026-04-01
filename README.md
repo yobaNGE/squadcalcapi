@@ -10,6 +10,6 @@ Does not have L1 cache yet, maybe someday.
 
 Supports http and socks5 proxies to bypass region blocks.
 
-Have sortof k8s distrubuted support, tho requires specific PVC setup. Tbh i did it, and only then had a thoght to measure rps. Sooooo, for squadcalc thats unnecessary. You probably encounter bandwidth restrictions before reaching max rps for replica.
+Have sortof k8s distrubuted support, tho requires specific PVC setup. Tbh i did it, and only then had a thought to measure rps. Sooooo, for squadcalc thats unnecessary. You probably encounter bandwidth restrictions before reaching max rps for replica.
 
 If sharkman reading this, im not trying to steal you backend, thats done mainly to reduce latency. 
