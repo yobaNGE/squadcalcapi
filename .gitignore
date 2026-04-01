@@ -1,0 +1,10 @@
+.build_state/
+/scripts/
+/pvc/
+/Taskfile.yml
+/docs/
+/deployments/
+/data/
+.idea
+/.dockerignore
+/Dockerfile
