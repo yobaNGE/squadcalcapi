@@ -55,12 +55,12 @@ func ClassifyPath(method string, requestPath string, apiPrefix string) RouteClas
 		return RouteClassProxyGet
 	case path == "/get/servers":
 		return RouteClassProxyGet
+	case path == "/get/weapons":
+		return RouteClassProxyGet
 	case path == "/get/layers":
 		return RouteClassLayersGet
 	case path == "/get/layer":
 		return RouteClassMirrorGet
-	case path == "/get/weapons":
-		return RouteClassUnsupported
 	case strings.HasPrefix(path, "/img/maps/"):
 		return RouteClassMirrorGet
 	default:

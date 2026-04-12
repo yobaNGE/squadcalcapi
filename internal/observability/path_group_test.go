@@ -13,6 +13,7 @@ func TestPathGroup(t *testing.T) {
 		{name: "session websocket", method: "GET", path: "/api/v2/", expected: "session_ws"},
 		{name: "health", method: "GET", path: "/api/v2/health", expected: "health"},
 		{name: "servers", method: "GET", path: "/api/v2/get/servers", expected: "servers"},
+		{name: "weapons", method: "GET", path: "/api/v2/get/weapons", expected: "weapons"},
 		{name: "layers", method: "GET", path: "/api/v2/get/layers", expected: "layers"},
 		{name: "layer", method: "GET", path: "/api/v2/get/layer", expected: "layer"},
 		{name: "static asset", method: "GET", path: "/api/v2/img/maps/albasrah/basemap.webp", expected: "asset_static"},
@@ -20,7 +21,7 @@ func TestPathGroup(t *testing.T) {
 		{name: "heightmap", method: "GET", path: "/api/v2/img/maps/albasrah/heightmap.json", expected: "asset_heightmap"},
 		{name: "post targets", method: "POST", path: "/api/v2/post/targets", expected: "post_targets"},
 		{name: "post weapons", method: "POST", path: "/api/v2/post/weapons", expected: "post_weapons"},
-		{name: "unsupported", method: "GET", path: "/api/v2/get/weapons", expected: "unsupported"},
+		{name: "unsupported", method: "GET", path: "/api/v2/get/unknown", expected: "unsupported"},
 	}
 
 	for _, tc := range testCases {

@@ -43,6 +43,8 @@ func PathGroup(method string, requestPath string, apiPrefix string) string {
 		return "health"
 	case "/get/servers":
 		return "servers"
+	case "/get/weapons":
+		return "weapons"
 	case "/get/layers":
 		return "layers"
 	case "/get/layer":

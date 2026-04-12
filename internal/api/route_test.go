@@ -17,11 +17,12 @@ func TestClassifyRequest(t *testing.T) {
 		{name: "session websocket root", method: http.MethodGet, target: "/api/v2/", expected: RouteClassProxyWebSocket},
 		{name: "proxy health", method: http.MethodGet, target: "/api/v2/health", expected: RouteClassProxyGet},
 		{name: "proxy servers", method: http.MethodGet, target: "/api/v2/get/servers", expected: RouteClassProxyGet},
+		{name: "proxy weapons", method: http.MethodGet, target: "/api/v2/get/weapons?map=AlBasrah&weapon=M109", expected: RouteClassProxyGet},
 		{name: "proxy post", method: http.MethodPost, target: "/api/v2/post/targets", expected: RouteClassProxyPost},
 		{name: "layers", method: http.MethodGet, target: "/api/v2/get/layers?map=AlBasrah", expected: RouteClassLayersGet},
 		{name: "mirror layer", method: http.MethodGet, target: "/api/v2/get/layer?name=AlBasrah_RAAS_v1", expected: RouteClassMirrorGet},
-		{name: "weapons unsupported", method: http.MethodGet, target: "/api/v2/get/weapons?map=AlBasrah&weapon=Mortar", expected: RouteClassUnsupported},
 		{name: "static map", method: http.MethodGet, target: "/api/v2/img/maps/albasrah/basemap.webp", expected: RouteClassMirrorGet},
+		{name: "unsupported get", method: http.MethodGet, target: "/api/v2/get/unknown", expected: RouteClassUnsupported},
 	}
 
 	for _, tc := range testCases {
